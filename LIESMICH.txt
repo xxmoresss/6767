@@ -1,0 +1,4 @@
+Bauen:  gradlew build   (Windows)   /   ./gradlew build  (Linux/Mac)   -- JDK 21 noetig
+Ergebnis: build/libs/cheatclient-1.0.0.jar  (NICHT die -sources.jar)
+Die .jar in den mods-Ordner vom NoRisk-Profil. Profil braucht Fabric + Fabric API fuer 1.21.11.
+Keybinds: J PearlCatch, K AxeMace, L AutoTotem, O ESP, P Freecam
